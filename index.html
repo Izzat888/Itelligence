@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
     <title>Itelligence</title>
 </head>
@@ -68,8 +69,8 @@
 <article class="article">
     <div class="container">
         <div class="article__container">
-            <img class="article__img" src="./assests/images/article.png" alt="images">
-            <div class="article__box">
+            <img data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine" class="article__img" src="./assests/images/article.png" alt="images">
+            <div class="article__box" data-aos="fade-left" data-aos-anchor="#example-anchor" data-aos-offset="1000" data-aos-duration="1000">
                 <h2 class="article__title">Apply AI, Deep Learning and Data Sciece to solve</h2>
                 <p class="article__text">Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups.</p>
                 <button class="article__btn">Learn More</button>
@@ -130,21 +131,21 @@
             </ul>
         </div>
         <div class="article__container">
-            <div class="article__box">
+            <div class="article__box" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
                 <h5 class="article-one__title">What our clients say about our awesome solutions</h5>
                 <p class="article-one__text">To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it who do not know.</p>
                 <p class="article-one__text">Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing .</p>
                 <p class="article-one__text">Lorem ipsum is placeholder previewing layouts and visual mockups.</p>
                 <p class="article-one__text">Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups.</p>
             </div>
-            <img class="article__two" src="./assests/images/articletwo.png" alt="images">
+            <img class="article__two" src="./assests/images/articletwo.png" alt="images" data-aos="fade-down-left" data-aos-duration="2000">
         </div>
     </div>
 </article>
 <!-- ---------------------------footer--------------------------- -->
  <footer class="footer">
     <div class="container">
-        <div class="footer__container">
+        <div class="footer__container" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
             <ul class="footer__list">
                 <li class="footer__item">
                     <img class="footer__img" src="./assests/images/footer.png" alt="images">
@@ -195,6 +196,7 @@
         </div>
     </div>
  </footer>
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="./js/main.js"></script>
 </body>
 </html>

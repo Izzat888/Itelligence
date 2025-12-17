@@ -1,3 +1,5 @@
+AOS.init();
+
 document.addEventListener('DOMContentLoaded', function () {
     const minSlider = document.getElementById('min-slider');
     const maxSlider = document.getElementById('max-slider');
